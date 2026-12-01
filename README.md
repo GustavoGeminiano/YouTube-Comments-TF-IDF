@@ -33,6 +33,6 @@ Make sure you have a **YouTube Data API v3 Key**. You can get one for free from 
 Clone this repository and install the required dependencies:
 
 ```bash
-git clone [https://github.com/GustavoGeminiano/TF-IDF-em-comentarios-do-Youtube.git](https://github.com/GustavoGeminiano/TF-IDF-em-comentarios-do-Youtube.git)
-cd TF-IDF-em-comentarios-do-Youtube
+git clone https://github.com/GustavoGeminiano/YouTube-Comments-TF-IDF.git
+cd YouTube-Comments-TF-IDF
 pip install -r requirements.txt
